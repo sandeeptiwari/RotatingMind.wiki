@@ -15,7 +15,8 @@ Output:-
 str1 equals str2 :true
 str1 equals str3 :false
 
-# Note:- equals method belongs from Object class String class override this method and changed it behavior, So in String class equals method compare two string char-by-char and case sensitivity as well.
+# Note:- 
+equals method belongs from Object class String class override this method and changed it behavior, So in String class equals method compare two string char-by-char and case sensitivity as well.
 
 # String Matching 
 For comparing text either into long text doc file or small, We need a String matching algorithm in this section we'll see some string matching techniques.
