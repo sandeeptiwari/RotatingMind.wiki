@@ -51,12 +51,16 @@
 26- [MultiplyExceptIndex](https://github.com/sandeeptiwari/RotatingMind/blob/master/MultiplyExceptIndex.java)
 
 27 - [Find the pair of two array ](https://github.com/sandeeptiwari/RotatingMind/tree/master/find_pair)
-   Problem : Given two array X and Y. Find out pair of elements (xi, yi) such that xi∈X and yi∈Y, where xi + yi = value;
+
+   Problem : Given two array X and Y. Find out pair of elements (xi, yi) such that xi∈X and yi∈Y, where xi + yi = value.
+
      - Use HashTable, Steps are as follows : 
-       1- Scan through all the elements in the array Y and put into HashMap's value and key would be index of Y's element
-       2- Now Scan X, suppose xi is current element and search yi = value - xi; into Hashmap, if found that would be your 
-          pair & return.
-    Complexity : 
-    insert into HashMap - o(1)
-    other loop - o(n)
-  Overall = o(n)
+
+       1. Scan through all the elements in the array Y and put into HashMap's value and key would be index of Y's element
+       2. Now Scan X, suppose xi is current element and search yi = value - xi; into Hashmap, if found that would be your 
+        pair & return.
+
+    **Complexity : **
+     insert into HashMap - o(1)
+     other loop - o(n)
+     Overall = o(n)
