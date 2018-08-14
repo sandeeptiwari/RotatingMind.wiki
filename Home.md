@@ -65,3 +65,8 @@
      other loop - o(n)
      Overall = o(n)
 28- [WAP to segregate 0 on left side and 1 on right side](https://github.com/sandeeptiwari/RotatingMind/blob/master/SortTheArray.java)
+
+29- [Given a list of intervals, merge all overlapping intervals](https://github.com/sandeeptiwari/RotatingMind/blob/master/MergeOverlappingIntervals.java)
+
+input : {[1, 4], [3, 6], [8, 10]}
+output : {[1, 6], [8, 10]}
