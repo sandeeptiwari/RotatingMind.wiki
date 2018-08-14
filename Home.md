@@ -64,3 +64,4 @@
      insert into HashMap - o(1)
      other loop - o(n)
      Overall = o(n)
+28- [WAP to segregate 0 on left side and 1 on right side](https://github.com/sandeeptiwari/RotatingMind/blob/master/SortTheArray.java)
