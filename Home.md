@@ -70,3 +70,6 @@
 
 input : {[1, 4], [3, 6], [8, 10]}
 output : {[1, 6], [8, 10]}
+
+30 - [Java Collection complexity](https://stackoverflow.com/questions/559839/big-o-summary-for-java-collections-framework-implementations)
+
