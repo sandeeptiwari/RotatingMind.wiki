@@ -73,5 +73,5 @@ output : {[1, 6], [8, 10]}
 
 30 - [Java Collection complexity](https://stackoverflow.com/questions/559839/big-o-summary-for-java-collections-framework-implementations)
 
-31 - [Sorting Map on the value basis] (https://github.com/sandeeptiwari/RotatingMind/blob/master/MapSorting.java)
+31 -[Sorting Map on the value basis](https://github.com/sandeeptiwari/RotatingMind/blob/master/MapSorting.java)
 
