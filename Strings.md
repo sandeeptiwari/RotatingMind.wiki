@@ -21,4 +21,24 @@ equals method belongs from Object class String class override this method and ch
 # String Matching 
 For comparing text either into long text doc file or small, We need a String matching algorithm in this section we'll see some string matching techniques.
 
- 
+
+=========================================================================================================================
+Q- 3 
+ Sample Input 0
+
+abccddde
+6
+1
+3
+12
+5
+9
+10
+Sample Output 0
+
+Yes
+Yes
+Yes
+Yes
+No
+No
