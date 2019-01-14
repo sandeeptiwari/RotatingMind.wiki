@@ -42,3 +42,6 @@ Yes
 Yes
 No
 No
+
+Solution:
+[WeightedUniformString.java](https://github.com/sandeeptiwari/RotatingMind/blob/master/WeightedUniformString.java)
