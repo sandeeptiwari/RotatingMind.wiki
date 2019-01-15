@@ -43,5 +43,8 @@ Yes
 No
 No
 
-Solution:
+#Solution:
 [WeightedUniformString.java](https://github.com/sandeeptiwari/RotatingMind/blob/master/WeightedUniformString.java)
+
+#Funny String
+[FunnyString.java](https://github.com/sandeeptiwari/RotatingMind/blob/master/FunnyString.java)
