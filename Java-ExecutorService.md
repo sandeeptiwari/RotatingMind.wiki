@@ -4,18 +4,29 @@ In java it is quite challenging to handling thread in efficient manner. Let's se
 
 ### Problem Statement : 
 Let's say we have to do 100 independent task. Surely you will think about thread. And will start something like this:
+
 `public class TaskManager{`
+
    `public static void main(String...args){`
+
     `createTask();`
+
   `}`
 
   `public static void createTask(){`
+
    `for(int i = 0; i< 100; i++){`
+
     `Thread thread = new Thread(() ->{`
+
           `System.out.println("Task no - "+i)`
+
      `})`
+
   `}`
+
 `}`
+
 `}`
 
 
