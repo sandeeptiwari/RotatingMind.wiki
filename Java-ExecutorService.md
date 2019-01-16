@@ -56,8 +56,7 @@ For overcoming this issue, Java Executor framework came into existence which, re
                 System.out.println("Task Done By " + Thread.currentThread().getName());
             });
         }
-    }
-  }
+    } }
 
 ### Framework's Skeleton
 
