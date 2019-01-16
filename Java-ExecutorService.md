@@ -24,13 +24,12 @@ Let's say we have to run 100 independent task. Surely you will think about threa
         }
     }}
 
-Yah! that's ok but think waht's going on here, you have created 100 new thread for each task, In java each java thread corresponds to individual OS's thread.
+Yah! that's ok but think what's going on here, you have created 100 new threads for each task, In java each java thread corresponds to individual OS's thread.
 
 Suppose your requirement is to run 1000 asynchronous task, We have to create 1000 new thread. oops...
-Since creating new thread in java is quite expensive task. So what happen in our case. Performance will get down.That's not ok.
+Since creating new thread in java is quite expensive task. So what'll happen in our case. Performance will get down.That's not ok.
 
-For overcoming this issue, Java Executor framework came into existence which resides into package **java.util.concurrent** 
-First we'll see how can we solve above issue with Executor framework.
+For overcoming this issue, Java Executor framework came into existence which, resides into package **java.util.concurrent** First we'll see how can we solve above issue with Executor framework.
 
    
     public class TaskRunner {
