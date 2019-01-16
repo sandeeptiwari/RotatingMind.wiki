@@ -9,9 +9,9 @@ Let's say we have to do 100 independent task. Surely you will think about thread
 
    `public static void main(String...args){`
 
-    `createTask();`
+    createTask();
 
-  `}`
+  }
 
   `public static void createTask(){`
 
@@ -23,10 +23,7 @@ Let's say we have to do 100 independent task. Surely you will think about thread
 
      `})`
 
-  `}`
-
-`}`
-
-`}`
+  `}`}
+}
 
 
