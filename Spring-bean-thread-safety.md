@@ -1,0 +1,1 @@
+Is Spring controller/service/singleton thread-safe?
