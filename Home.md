@@ -77,3 +77,5 @@ output : {[1, 6], [8, 10]}
 
 32- [Combination Sum (Java)](https://github.com/sandeeptiwari/RotatingMind/blob/master/CombinationSum.java)
 
+33- [Implement Stack using Two Queues](https://github.com/sandeeptiwari/RotatingMind/blob/master/StackUsingTwoQ.java)
+
