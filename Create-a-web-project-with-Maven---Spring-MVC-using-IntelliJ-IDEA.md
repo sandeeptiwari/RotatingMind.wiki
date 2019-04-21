@@ -15,7 +15,7 @@ Step 4:- fill the “GroupId” and “ArtifactId”. & click “next”.
 
 Step 5:- after successfully creation of project, select “main”, right click create new director put name "java".
 
-Step 6:- choose java right click on that & in "Make Directory as" click on  "Source Root" .
+Step 6:- choose java, right click on this dir & choose "Make Directory as" & click on  "Source Root" .
 
 
 
