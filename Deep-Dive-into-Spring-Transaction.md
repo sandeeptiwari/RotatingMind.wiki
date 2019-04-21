@@ -7,7 +7,7 @@ Exception in thread "main" org.hibernate.HibernateException: Could not obtain tr
 	at co.in.sandi.boot.ApplicationInitializer.main(ApplicationInitializer.java:22)
 
 Solu:
-`[stackoverflow](https://stackoverflow.com/questions/26203446/spring-hibernate-could-not-obtain-transaction-synchronized-session-for-current)`
+[stackoverflow](https://stackoverflow.com/questions/26203446/spring-hibernate-could-not-obtain-transaction-synchronized-session-for-current)
 
 
 `You must enable the transaction support (<tx:annotation-driven> or @EnableTransactionManagement) and declare the transactionManager and it should work through the SessionFactory.`
