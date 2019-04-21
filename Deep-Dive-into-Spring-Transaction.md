@@ -1,1 +1,19 @@
-### What is Transaction?
+### Issue::
+Exception in thread "main" org.hibernate.HibernateException: Could not obtain transaction-synchronized Session for current thread
+	at org.springframework.orm.hibernate5.SpringSessionContext.currentSession(SpringSessionContext.java:143)
+	at org.hibernate.internal.SessionFactoryImpl.getCurrentSession(SessionFactoryImpl.java:478)
+	at co.in.sandi.dao.impl.UserDAOImpl.insertUser(UserDAOImpl.java:23)
+	at co.in.sandi.tx.impl.UserManagerImpl.insertUser(UserManagerImpl.java:21)
+	at co.in.sandi.boot.ApplicationInitializer.main(ApplicationInitializer.java:22)
+
+Solu:
+[stackoverflow](https://stackoverflow.com/questions/26203446/spring-hibernate-could-not-obtain-transaction-synchronized-session-for-current)
+
+
+You must enable the transaction support (<tx:annotation-driven> or @EnableTransactionManagement) and declare the transactionManager and it should work through the SessionFactory.
+
+You must add @Transactional into your @Repository
+
+With @Transactional in your @Repository Spring is able to apply transactional support into your repository.
+
+Your Student class has no the @javax.persistence.* annotations how @Entity, I am assuming the Mapping Configuration for that class has been defined through XML.
