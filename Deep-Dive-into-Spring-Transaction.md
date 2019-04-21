@@ -50,6 +50,8 @@ Transaction management through code.
 This means you separate transaction management from the business code. You only use annotations or XML-based configuration to manage the transactions
 
 
+### Useful Links:
+ 1- [Tips for Debugging Spring's @Transactional Annotation](http://blog.timmattison.com/archives/2012/04/19/tips-for-debugging-springs-transactional-annotation/)
 
 
 ### Issue::
