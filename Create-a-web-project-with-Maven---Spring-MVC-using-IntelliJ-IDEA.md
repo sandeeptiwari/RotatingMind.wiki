@@ -5,7 +5,11 @@ Step 1:- open IntelliJ IDEA, click on new project in file menu.
 
 Step 2:- choose “Maven”. Then, click “Create from archetype”.
 
-Step 3:- Select artifact “org.apache.maven.archetypes:maven-archetype-webapp” and click on next button.
+Step 3:- Select artifact 
+
+> org.apache.maven.archetypes:maven-archetype-webapp
+
+and click on next button.
 
 Step 4:- fill the “GroupId” and “ArtifactId”. & click “next”.
 
