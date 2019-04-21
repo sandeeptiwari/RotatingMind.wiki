@@ -7,16 +7,16 @@ Exception in thread "main" org.hibernate.HibernateException: Could not obtain tr
 	at co.in.sandi.boot.ApplicationInitializer.main(ApplicationInitializer.java:22)
 
 Solu:
-[stackoverflow](https://stackoverflow.com/questions/26203446/spring-hibernate-could-not-obtain-transaction-synchronized-session-for-current)
+`[stackoverflow](https://stackoverflow.com/questions/26203446/spring-hibernate-could-not-obtain-transaction-synchronized-session-for-current)`
 
 
-You must enable the transaction support (<tx:annotation-driven> or @EnableTransactionManagement) and declare the transactionManager and it should work through the SessionFactory.
+`You must enable the transaction support (<tx:annotation-driven> or @EnableTransactionManagement) and declare the transactionManager and it should work through the SessionFactory.`
 
-You must add @Transactional into your @Repository
+`You must add @Transactional into your @Repository`
 
-With @Transactional in your @Repository Spring is able to apply transactional support into your repository.
+`With @Transactional in your @Repository Spring is able to apply transactional support into your repository.`
 
-Your Student class has no the @javax.persistence.* annotations how @Entity, I am assuming the Mapping Configuration for that class has been defined through XML.
+`Your Student class has no the @javax.persistence.* annotations how @Entity, I am assuming the Mapping Configuration for that class has been defined through XML.`
 
 ### Issue :
 org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'sessionFactory' defined in co.in.sandi.config.AppConfig: Invocation of init method failed; nested exception is java.lang.NoSuchMethodError: javax.persistence.Table.indexes()[Ljavax/persistence/Index;
