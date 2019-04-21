@@ -53,6 +53,8 @@ This means you separate transaction management from the business code. You only 
 ### Useful Links:
  1- [Tips for Debugging Spring's @Transactional Annotation](http://blog.timmattison.com/archives/2012/04/19/tips-for-debugging-springs-transactional-annotation/)
 
+2- [how to use spring transaction in multithread](https://stackoverflow.com/questions/10407301/how-to-use-spring-transaction-in-multithread)
+
 
 ### Issue::
 Exception in thread "main" org.hibernate.HibernateException: Could not obtain transaction-synchronized Session for current thread
