@@ -17,3 +17,9 @@ You must add @Transactional into your @Repository
 With @Transactional in your @Repository Spring is able to apply transactional support into your repository.
 
 Your Student class has no the @javax.persistence.* annotations how @Entity, I am assuming the Mapping Configuration for that class has been defined through XML.
+
+### Issue :
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'sessionFactory' defined in co.in.sandi.config.AppConfig: Invocation of init method failed; nested exception is java.lang.NoSuchMethodError: javax.persistence.Table.indexes()[Ljavax/persistence/Index;
+
+Solu:
+[stackoverflow](https://stackoverflow.com/questions/20734540/nosuchmethoderror-in-javax-persistence-table-indexesljavax-persistence-index)
