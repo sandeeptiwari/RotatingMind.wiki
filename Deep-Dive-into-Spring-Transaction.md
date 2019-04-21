@@ -40,6 +40,14 @@ There may be many transaction processing with the same data set at the same time
 
 Once a transaction has completed, the results of this transaction have to be made permanent and cannot be erased from the database due to system failure.
 
+Spring support two types of transaction management:
+ > Programatic transaction management : 
+   
+Transaction management through code.
+
+> Declarative transaction management : 
+   
+This means you separate transaction management from the business code. You only use annotations or XML-based configuration to manage the transactions
 
 
 
