@@ -79,3 +79,5 @@ output : {[1, 6], [8, 10]}
 
 33- [Implement Stack using Two Queues](https://github.com/sandeeptiwari/RotatingMind/blob/master/StackUsingTwoQ.java)
 
+34- [Count ways to express a number as sum of consecutive numbers](https://github.com/sandeeptiwari/RotatingMind/blob/master/ConsecutiveNumberSum.java)
+
