@@ -1,29 +1,29 @@
 ### Q-1 What are Three Golden Rules of TDD?
 
 Ans: 
+  The cycle at the heart of TDD is: 
+     
+     - Write a test
+     - Write some code to get the test to pass
+     - Refactor the code to be as simple an implementation of the tested featurs as possible
+     - Repeat
 
-    The cycle at the heart of TDD is: 
+   Reference Image is bellow : 
+![TTD Cycle](https://github.com/sandeeptiwari/RotatingMind/blob/master/tdd_cycle.png)
 
-    * Write a test
-    * Write some code to get the test to pass
-    * Refactor the code to be as simple an implementation of the tested featurs as possible
-    * Repeat
-
-    ![TDD cycle](https://github.com/sandeeptiwari/RotatingMind/blob/master/tdd_cycle.png)
-
-    1. Tests provide feedback regarding
-    2. Whether the system works
-    3. If the system is well-structured
+    - Tests provide feedback regarding
+    - Whether the system works
+    - If the system is well-structured
 
 By writing the Test first, we get double the benefit. The Exercise of Writing the Tests:
 
-    Makes us clarify the acceptance criteria for the next piece of work – we have to ask 
-    ourselves how we can tell when we are done (design)
+    - Makes us clarify the acceptance criteria for the next piece of work – we have to ask 
+      ourselves how we can tell when we are done (design)
 
-    Encourages us to write loosely coupled components, so they can easily be tested in isolation and, 
-    at higher levels, combined together (design)
+    - Encourages us to write loosely coupled components, so they can easily be tested in isolation and, 
+      at higher levels, combined together (design)
 
-    Adds an executable description of what the code does (design)
+    - Adds an executable description of what the code does (design)
 
 Whereas Running the Tests :
 
