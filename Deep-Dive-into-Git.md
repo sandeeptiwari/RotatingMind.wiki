@@ -12,4 +12,4 @@ Once you will run above command, it will open text editor/Vim
 `    git push -f`
         
 
-### Squashing More than 1 commit into single commit :
+### Squashing More than 1 commits into single commit :
