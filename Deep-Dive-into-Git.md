@@ -1,5 +1,7 @@
 ### Edit to commit message after push over Git:
 If it is the most recent commit, you can simply do this:
+
+
 `     git commit --amend`
 
 Once you will run above command, it will open text editor/Vim
