@@ -15,3 +15,11 @@ Once you will run above command, it will open text editor/Vim
         
 
 ### Squashing More than 1 commits into single commit :
+
+The first thing to do is open git bash to start an interactive rebase session
+
+> git rebase --interactive HEAD~[N]  
+   OR
+> git rebase -i HEAD~N
+
+where N is number of commit to squash, After running above command bellow option window will open
