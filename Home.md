@@ -81,3 +81,5 @@ output : {[1, 6], [8, 10]}
 
 34- [Count ways to express a number as sum of consecutive numbers](https://github.com/sandeeptiwari/RotatingMind/blob/master/ConsecutiveNumberSum.java)
 
+35- [Given an Array: [5, 10, 4, 0, 2, 4, 6, 31, 6, 6, 8, 5, 1, 2, 3 ], find the number that is sum of its left and right subarrays.] (https://github.com/sandeeptiwari/RotatingMind/blob/master/FindSumOfSubArray.java)
+
