@@ -70,3 +70,4 @@
 19. Quickly find a commit that broke your feature (EXTRA AWESOME)
 
    ` git bisect`
+<hr>
