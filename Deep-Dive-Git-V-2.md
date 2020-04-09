@@ -1,3 +1,4 @@
+[Previous](https://github.com/sandeeptiwari/RotatingMind/wiki/Deep-Dive-into-Git)
 ### Git Tips For Everyday Use
 
 ## Table of Contents:
