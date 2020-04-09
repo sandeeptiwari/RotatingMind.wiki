@@ -214,5 +214,5 @@ in above image there are 2 commits, since they are displaying in a reverse order
 
 So for combining these commits into single commit.You need to change pick as f (fixup) and save file and close the file. What fixup does actually, it is similar like squash but there is minor difference, it discards this commits from log file. In summary you couldn't find these commit in log.
 
-
+[Continue...](https://github.com/sandeeptiwari/RotatingMind/wiki/Deep-Dive-Git-V-2)
 
