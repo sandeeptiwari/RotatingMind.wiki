@@ -21,3 +21,9 @@ docker run --detach --env MYSQL_ROOT_PASSWORD=dummypassword --env MYSQL_USER=roo
 ```
 docker container ls -a
 ```
+
+5- To see docked images
+
+```
+ docker images
+```
