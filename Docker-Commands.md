@@ -27,3 +27,9 @@ docker container ls -a
 ```
  docker images
 ```
+
+6- To create docker image
+
+```
+docker bukld . -t brainy-api
+```
