@@ -15,3 +15,9 @@ docker push new-repo:tagname
 ```
 docker run --detach --env MYSQL_ROOT_PASSWORD=dummypassword --env MYSQL_USER=root --env MYSQL_PASSWORD=dummytodos --env MYSQL_DATABASE=todos --name mysql --publish 3306:3306 mysql:5.7
 ```
+
+4- check all container list
+
+```
+docker container ls -a
+```
