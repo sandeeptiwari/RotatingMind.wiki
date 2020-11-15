@@ -1,6 +1,12 @@
 ### Introduction:
 Since I am using git since last 5 years approx I just want to share something here, Hope this will be helpful for everyone
 
+### SetUp SSH
+
+* mkdir -p /c/dev/.ssh
+* ssh-keygen -f $HOME/.ssh/id_rsa -N ''
+* cat >/dev/clipboard /c/dev/.ssh/id_rsa.pub
+
 ### Commands:
 ```
  git init (start repo)
