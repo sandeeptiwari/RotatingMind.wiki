@@ -1,6 +1,11 @@
 ### Introduction:
 Since I am using git since last 5 years approx I just want to share something here, Hope this will be helpful for everyone
 
+### Installation
+  1- Download git from here https://git-scm.com/downloads
+  2- Install it of your machine
+  3- set environment path
+
 ### SetUp SSH
 
 * mkdir -p /c/dev/.ssh
